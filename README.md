@@ -27,4 +27,4 @@ After changing anything in `src/` or `style.css`, run `sh src/build.sh`. Open `i
 
 ## Hosting
 
-The site is on Vercel, connected to the `main` branch. Vercel publishes every push by itself.
+The site is on Vercel, connected to the `main` branch. Commits must use the repository owner's GitHub email, or Vercel may not publish them. Vercel publishes every push by itself.
