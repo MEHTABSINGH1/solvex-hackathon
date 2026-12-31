@@ -26,6 +26,8 @@ header.solid{background:var(--ink)}
 nav{display:flex;gap:26px;margin-left:auto}
 nav a{font-size:16px;font-weight:600;text-decoration:none;padding:10px 0;white-space:nowrap}
 nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+nav .in{display:none}.signin{margin-right:-16px;white-space:nowrap}.acts .mine{display:none}
+@media(max-width:1180px) and (min-width:1081px){header{gap:18px}nav{gap:18px}.signin{margin-right:-8px}}
 #burger{display:none;width:46px;height:46px;background:none;border:0;padding:12px;cursor:pointer}
 #burger i{display:block;height:3px;background:#fff;margin:6px 0;transition:transform .2s}
 #burger[aria-expanded=true] i:first-child{transform:translateY(4.5px) rotate(45deg)}
@@ -127,7 +129,7 @@ dialog :focus-visible{outline-color:var(--ink)}
   nav a{font-size:30px;font-weight:800;padding:9px 0}
   .menu nav{visibility:visible;opacity:1}
   #burger{display:block;margin-right:-12px}
-  header{gap:10px}header .btn{margin-left:auto}
+  header{gap:10px}header .signin{margin:0 0 0 auto}header .signin+.btn{margin-left:0}
   .grid{grid-template-columns:1fr 1fr}
   .judging dl{grid-template-columns:1fr 1fr}
   .intro{width:38vw}
@@ -163,7 +165,8 @@ dialog :focus-visible{outline-color:var(--ink)}
   .submit li{grid-template-columns:1fr;gap:2px}
   .judging dl{grid-template-columns:1fr}.judging dl div{padding-bottom:22px}
   .btn.small{padding:6px 16px}.logo img{width:118px}
-  .acts .line{display:none}
+  header .signin{display:none}header .signin+.btn{margin-left:auto}nav .in{display:block}
+  .acts .line{display:none}.acts .mine{display:inline-flex}
   .acts .btn{width:100%;max-width:340px}
   dialog[open]{grid-template-columns:1fr}dialog img{height:180px}dialog>div{padding:24px 20px}
 }

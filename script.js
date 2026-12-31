@@ -1,5 +1,7 @@
 // Change these if the form or the dates change.
 const FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSf4LhvD2XZcs13qyZGOOVUqenjHFHWpNgatwWd1bl3ep2-z2g/viewform';
+// One sign-in link: mentors land on the dashboard, students on their own page.
+const SIGNIN = 'https://script.google.com/macros/s/AKfycbw6CxDz03HPDfh_ojBt2cPs52G66VCHP-qu9Xakqfq5i9KFYUpEJSY_-A_Ra-4AqbKE/exec';
 const START = new Date('2027-01-20T00:00:00+05:30');
 const END = new Date('2027-01-23T00:00:00+05:30');
 
@@ -15,6 +17,7 @@ const HARD = ['Predict food waste in a canteen from past data', 'Predict electri
 
 const $ = id => document.getElementById(id);
 
+document.querySelectorAll('[data-signin]').forEach(a => { a.href = SIGNIN; a.target = '_blank'; a.rel = 'noopener'; });
 document.querySelectorAll('[data-register]').forEach(a => { a.href = FORM; a.target = '_blank'; a.rel = 'noopener'; });
 
 $('grid').innerHTML = TRACKS.map((t, i) => `<article class="card"><img src="assets/${t.pic}.webp" alt="${t.alt}" width="640" height="640" loading="lazy"><h3>${t.name}</h3><p>${t.line}</p><button class="btn small" data-i="${i}" aria-label="See ideas for ${t.name}">See ideas</button></article>`).join('');
