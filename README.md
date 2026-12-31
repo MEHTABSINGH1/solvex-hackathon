@@ -10,17 +10,20 @@ Website for SolveX 2027, the Kalvium student hackathon on 20, 21 and 22 January 
 |---|---|
 | `index.html` | All page text and sections |
 | `style.css` | Colours, layout, phone and laptop sizes |
-| `script.js` | Registration link, event dates, track ideas, countdown |
+| `src/site.js` | Registration link, event dates, track ideas, countdown |
+| `src/guard.js` | Page protection: blocked keys, alarm, hidden page |
+| `script.js` | Scrambled code made from the two files above. Do not edit it |
+| `vercel.json` | Security settings |
 | `assets/` | Pictures, logo and font |
 | `files/` | Student guide (PDF) and posters |
 
 ## How to change things
 
-- **Registration form link or event dates:** change `FORM`, `START` and `END` at the top of `script.js`.
-- **Track names and example problems:** change `TRACKS` in `script.js`.
+- **Registration form link or event dates:** change `FORM`, `START` and `END` at the top of `src/site.js`.
+- **Track names and example problems:** change `TRACKS` in `src/site.js`.
 - **Rules, questions, contacts:** change the text in `index.html`.
 
-There is nothing to install or build. Open `index.html` in a browser to see the site. Every push to `main` updates the live site.
+After changing anything in `src/` or `style.css`, run `sh src/build.sh`. Open `index.html` in a browser to see the site. Every push to `main` updates the live site.
 
 ## Hosting
 

@@ -177,3 +177,16 @@ dialog :focus-visible{outline-color:var(--ink)}
   #count span{width:50px;padding:6px 0}#count b{font-size:20px}
   nav{justify-content:flex-start;overflow:auto}nav a{font-size:22px;padding:5px 0}
 }
+
+/* Page protection */
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+img{-webkit-user-drag:none}
+.guarded body>*:not(#guard){visibility:hidden!important}
+.guarded body>*:not(#guard) *{visibility:hidden!important}
+#guard{position:fixed;inset:0;z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:28px;background:var(--ink);color:#fff;text-align:center;cursor:pointer}
+#guard[hidden]{display:none}
+#guard.alarm{background:var(--red)}
+#guard b{width:84px;height:84px;border:6px solid #fff;border-radius:50%;font-size:46px;line-height:70px;font-weight:900;margin-bottom:10px}
+#guard strong{font-size:clamp(28px,5vw,56px);font-weight:900;line-height:1.1}
+#guard span{font-size:18px;max-width:30em}
+@media print{body{display:none!important}}
