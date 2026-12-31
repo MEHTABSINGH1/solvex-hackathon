@@ -2,7 +2,7 @@
 
 Website for SolveX 2027, the Kalvium student hackathon on 20, 21 and 22 January 2027.
 
-**Live site:** https://mehtabsingh1.github.io/solvex-hackathon/
+**Live site:** https://solvex-2027.vercel.app/
 
 ## Files
 
@@ -24,4 +24,4 @@ There is nothing to install or build. Open `index.html` in a browser to see the 
 
 ## Hosting
 
-GitHub Pages: Settings > Pages > Deploy from a branch > `main` > `/ (root)` > Save.
+The site is on Vercel, connected to the `main` branch. Vercel publishes every push by itself.
