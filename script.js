@@ -20,7 +20,9 @@ const $ = id => document.getElementById(id);
 document.querySelectorAll('[data-signin]').forEach(a => { a.href = SIGNIN; a.target = '_blank'; a.rel = 'noopener'; });
 document.querySelectorAll('[data-register]').forEach(a => { a.href = FORM; a.target = '_blank'; a.rel = 'noopener'; });
 
-$('grid').innerHTML = TRACKS.map((t, i) => `<article class="card"><img src="assets/${t.pic}.webp" alt="${t.alt}" width="640" height="640" loading="lazy"><h3>${t.name}</h3><p>${t.line}</p><button class="btn small" data-i="${i}" aria-label="See ideas for ${t.name}">See ideas</button></article>`).join('');
+// Change to true to bring back the "See ideas" buttons.
+const SHOW_IDEAS = false;
+$('grid').innerHTML = TRACKS.map((t, i) => `<article class="card"><img src="assets/${t.pic}.webp" alt="${t.alt}" width="640" height="640" loading="lazy"><h3>${t.name}</h3><p>${t.line}</p>${SHOW_IDEAS ? `<button class="btn small" data-i="${i}" aria-label="See ideas for ${t.name}">See ideas</button>` : ''}</article>`).join('');
 $('hard').innerHTML = HARD.map(h => `<li>${h}</li>`).join('');
 
 // Track ideas window

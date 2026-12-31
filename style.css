@@ -65,6 +65,7 @@ h1{position:absolute;left:0;right:0;top:clamp(64px,8.5vh,92px);text-align:center
 .card:hover img{transform:translateY(-10px) scale(1.04)}
 .card h3{font-size:clamp(21px,1.9vw,27px);font-weight:800}
 .card p{margin:8px 0 20px;color:#e2d6d3;flex:1}
+.card p:last-child{margin-bottom:0}
 .card .btn{align-self:flex-start}
 
 .own{background:var(--red);display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(32px,6vw,96px)}
